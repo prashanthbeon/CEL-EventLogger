@@ -1,0 +1,15 @@
+# MPLAB X build & IDE artifacts
+firmware/sam_d21_xpro.X/build/
+firmware/sam_d21_xpro.X/debug/
+firmware/sam_d21_xpro.X/dist/
+firmware/sam_d21_xpro.X/queuelogs/
+firmware/sam_d21_xpro.X/nbproject/private/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Office temp lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
